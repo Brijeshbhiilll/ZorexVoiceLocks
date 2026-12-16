@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://android.com"
+    xmlns:ads="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D12"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- App Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zorex Voice Locks"
+            android:textColor="#FFD700"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Voice Lock • Face Lock • App Locker"
+            android:textColor="#A0A0B0"
+            android:textSize="13sp" />
+
+        <!-- Pro Plan Banner (₹2 Trial -> ₹37/Month) -->
+        <LinearLayout
+            android:id="@+id/cardProPlan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#1E1B10"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👑 ZOREX PRO PLAN"
+                android:textColor="#FFD700"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="1 दिन के लिए सिर्फ ₹2 दें, उसके बाद ₹37/माह। सभी 15 थीम्स, गैलरी वॉलपेपर और Ad-Free अनुभव पाएं।"
+                android:textColor="#E0E0E0"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnBuyPro"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#FFD700"
+                android:text="Start 1-Day Trial for ₹2"
+                android:textColor="#000000"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Master Lock Switch -->
+        <Switch
+            android:id="@+id/switchEnableLock"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:background="#181822"
+            android:paddingHorizontal="16dp"
+            android:text="Enable Screen Voice Lock"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <!-- Voice Password & PIN Setup -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#181822"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Set Voice Password &amp; Backup PIN"
+                android:textColor="#FFD700"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etVoicePass"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="#252535"
+                android:hint="गुप्त शब्द लिखें (जैसे: Open Phone)"
+                android:paddingHorizontal="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888899" />
+
+            <EditText
+                android:id="@+id/etSetPin"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="#252535"
+                android:hint="4-अंकों का बैकअप PIN (जैसे: 1234)"
+                android:inputType="numberPassword"
+                android:maxLength="4"
+                android:paddingHorizontal="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888899" />
+
+            <Button
+                android:id="@+id/btnSaveSecurity"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#FFD700"
+                android:text="Save Voice &amp; PIN"
+                android:textColor="#000000"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 15 Premium Themes & Gallery Wallpaper -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#181822"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15 Premium Themes &amp; Wallpaper"
+                android:textColor="#FFD700"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinnerThemes"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="#252535" />
+
+            <Button
+                android:id="@+id/btnGalleryWallpaper"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:text="Choose Gallery Photo (Pro)"
+                android:textColor="#FFD700" />
+        </LinearLayout>
+
+        <!-- App Lock & Test Lock -->
+        <Button
+            android:id="@+id/btnAppLockSetup"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#252535"
+            android:text="🔒 Setup App Lock (WhatsApp, Insta)"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnPreviewLock"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#2E7D32"
+            android:text="👁️ Preview Lock Screen Now"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <!-- AdMob Banner Ad -->
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adViewBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            ads:adSize="BANNER"
+            ads:adUnitId="ca-app-pub-3940256099942544/6300978111" />
+
+    </LinearLayout>
+</ScrollView>
+￼Enterversion="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://android.com"
+    xmlns:ads="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D12"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- App Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zorex Voice Locks"
+            android:textColor="#FFD700"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Voice Lock • Face Lock • App Locker"
+            android:textColor="#A0A0B0"
+            android:textSize="13sp" />
+
+        <!-- Pro Plan Banner (₹2 Trial -> ₹37/Month) -->
+        <LinearLayout
+            android:id="@+id/cardProPlan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#1E1B10"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👑 ZOREX PRO PLAN"
+                android:textColor="#FFD700"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="1 दिन के लिए सिर्फ ₹2 दें, उसके बाद ₹37/माह। सभी 15 थीम्स, गैलरी वॉलपेपर और Ad-Free अनुभव पाएं।"
+                android:textColor="#E0E0E0"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnBuyPro"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#FFD700"
+                android:text="Start 1-Day Trial for ₹2"
+                android:textColor="#000000"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Master Lock Switch -->
+        <Switch
+            android:id="@+id/switchEnableLock"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:background="#181822"
+            android:paddingHorizontal="16dp"
+            android:text="Enable Screen Voice Lock"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <!-- Voice Password & PIN Setup -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#181822"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Set Voice Password &amp; Backup PIN"
