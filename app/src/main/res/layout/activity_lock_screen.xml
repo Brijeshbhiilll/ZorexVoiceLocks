@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://android.com"
+    android:id="@+id/lockScreenRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D12"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:id="@+id/clockContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="36dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextClock
+            android:id="@+id/lockDigitalClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format12Hour="hh:mm a"
+            android:format24Hour="HH:mm"
+            android:textColor="#FFFFFF"
+            android:textSize="52sp"
+            android:textStyle="bold" />
+
+        <TextClock
+            android:id="@+id/lockDateClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:format12Hour="EEEE, dd MMMM"
+            android:format24Hour="EEEE, dd MMMM"
+            android:textColor="#FFD700"
+            android:textSize="16sp" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvVoiceStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="माइक दबाएं और अपना पासवर्ड बोलें"
+            android:textColor="#E0E0E0"
+            android:textSize="16sp" />
+
+        <ImageButton
+            android:id="@+id/btnVoiceUnlock"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="20dp"
+            android:background="@android:drawable/dialog_holo_dark_frame"
+            android:contentDescription="Voice Unlock Mic"
+            android:padding="20dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:tint="#FFD700" />
+
+        <Button
+            android:id="@+id/btnFaceUnlock"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Face / Fingerprint से खोलें"
+            android:textColor="#FFD700" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etBackupPin"
+            android:layout_width="160dp"
+            android:layout_height="50dp"
+            android:background="#1E1E2A"
+            android:gravity="center"
+            android:hint="4-Digit PIN"
+            android:inputType="numberPassword"
+            android:maxLength="4"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#777788" />
+
+        <Button
+            android:id="@+id/btnVerifyPin"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_marginStart="12dp"
+            android:backgroundTint="#FFD700"
+            android:text="Unlock"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>
