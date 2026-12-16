@@ -1,5 +1,5 @@
 package com.smartvoicelock.app
-
+<manifest xmlns:android="http://https://android.com/apk/res/android"
 import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Intent
